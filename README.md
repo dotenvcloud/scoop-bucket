@@ -15,4 +15,4 @@ scoop install dotenv-cli
 
 ## Documentation
 
-Visit [https://dotenv.cloud/docs/cli](https://dotenv.cloud/docs/cli) for more information.
+Visit [https://dotenv.cloud/documentation/cli/overview](https://dotenv.cloud/documentation/cli/overview) for more information.
