@@ -1,19 +1,19 @@
 {
-    "version": "1.7.0",
+    "version": "1.7.1",
     "architecture": {
         "32bit": {
-            "url": "https://github.com/dotenvcloud/cli/releases/download/v1.7.0/dotenv-cli_1.7.0_windows_386.zip",
+            "url": "https://github.com/dotenvcloud/cli/releases/download/v1.7.1/dotenv-cli_1.7.1_windows_386.zip",
             "bin": [
                 "dotenv.exe"
             ],
-            "hash": "0fc952334f4ddba5a0c6cd828663d03a9b51fd8b5e13e315715af97db79dd861"
+            "hash": "b10aace231a70cedaf77c090c271300fa1021c4f02dc2ed52d123b5ae2538c34"
         },
         "64bit": {
-            "url": "https://github.com/dotenvcloud/cli/releases/download/v1.7.0/dotenv-cli_1.7.0_windows_amd64.zip",
+            "url": "https://github.com/dotenvcloud/cli/releases/download/v1.7.1/dotenv-cli_1.7.1_windows_amd64.zip",
             "bin": [
                 "dotenv.exe"
             ],
-            "hash": "d23de0734bdc8491076f31064e21fd29738a9e0a5a520c3dac8ab77a4a05ea18"
+            "hash": "7a8b83d704f418aa299dfd44fd1040d0ffed74faa0d8dfc2ecc35613d7bb27dd"
         }
     },
     "homepage": "https://dotenv.cloud",
